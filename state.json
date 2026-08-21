@@ -1,0 +1,13 @@
+{
+  "JOI_2026-10-09_2026-10-13": { "alerted_tier": null, "last_price": null, "last_checked": null },
+  "JOI_2026-11-06_2026-11-09": { "alerted_tier": null, "last_price": null, "last_checked": null },
+  "JOI_2026-11-20_2026-11-23": { "alerted_tier": null, "last_price": null, "last_checked": null },
+
+  "NVT_2026-10-09_2026-10-13": { "alerted_tier": null, "last_price": null, "last_checked": null },
+  "NVT_2026-11-06_2026-11-09": { "alerted_tier": null, "last_price": null, "last_checked": null },
+  "NVT_2026-11-20_2026-11-23": { "alerted_tier": null, "last_price": null, "last_checked": null },
+
+  "CWB_2026-10-09_2026-10-13": { "alerted_tier": null, "last_price": null, "last_checked": null },
+  "CWB_2026-11-06_2026-11-09": { "alerted_tier": null, "last_price": null, "last_checked": null },
+  "CWB_2026-11-20_2026-11-23": { "alerted_tier": null, "last_price": null, "last_checked": null }
+}

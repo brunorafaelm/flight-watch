@@ -1,0 +1,45 @@
+{
+  "destino": "CGH",
+  "moeda": "BRL",
+  "passageiros": "1 adulto, economy",
+  "origens": [
+    {
+      "codigo": "JOI",
+      "nome": "Joinville",
+      "preferencial": true,
+      "kayak_slug": "JOI-CGH",
+      "thresholds": {
+        "nivel_1": 600,
+        "nivel_2": 700
+      },
+      "logic_note": "Nivel 1 = preco < 600 (melhor). Nivel 2 = preco < 700 e >= 600 (aceitavel). Se preco < 600, tier = nivel_1. Se 600 <= preco < 700, tier = nivel_2. Se preco >= 700, tier = nenhum."
+    },
+    {
+      "codigo": "NVT",
+      "nome": "Navegantes",
+      "preferencial": false,
+      "kayak_slug": "NVT-CGH",
+      "thresholds": {
+        "nivel_1": 600,
+        "nivel_2": 500
+      },
+      "logic_note": "Nivel 2 = preco < 500 (melhor). Nivel 1 = preco < 600 e >= 500 (aceitavel). Se preco < 500, tier = nivel_2. Se 500 <= preco < 600, tier = nivel_1. Se preco >= 600, tier = nenhum."
+    },
+    {
+      "codigo": "CWB",
+      "nome": "Curitiba",
+      "preferencial": false,
+      "kayak_slug": "CWB-CGH",
+      "thresholds": {
+        "nivel_1": 600,
+        "nivel_2": 500
+      },
+      "logic_note": "Nivel 2 = preco < 500 (melhor). Nivel 1 = preco < 600 e >= 500 (aceitavel). Se preco < 500, tier = nivel_2. Se 500 <= preco < 600, tier = nivel_1. Se preco >= 600, tier = nenhum."
+    }
+  ],
+  "janelas_de_datas": [
+    { "ida": "2026-10-09", "volta": "2026-10-13" },
+    { "ida": "2026-11-06", "volta": "2026-11-09" },
+    { "ida": "2026-11-20", "volta": "2026-11-23" }
+  ]
+}
